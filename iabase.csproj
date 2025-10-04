@@ -1,0 +1,42 @@
+<Project Sdk="Microsoft.NET.Sdk.WindowsDesktop">
+  <PropertyGroup>
+    <AssemblyName>kripytonianoJarvisFREE</AssemblyName>
+    <GenerateAssemblyInfo>False</GenerateAssemblyInfo>
+    <OutputType>WinExe</OutputType>
+    <UseWindowsForms>True</UseWindowsForms>
+    <TargetFramework>net40</TargetFramework>
+    <PlatformTarget>x86</PlatformTarget>
+  </PropertyGroup>
+  <PropertyGroup>
+    <LangVersion>12.0</LangVersion>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationIcon>app.ico</ApplicationIcon>
+    <RootNamespace />
+  </PropertyGroup>
+  <ItemGroup>
+    <None Remove="7c--c---21f-f-txo-.g----5---r-6h--e-l" />
+    <None Remove="---0l8-8-wxv-d-f-h.54-f-2-y---b----j-" />
+    <None Remove="---uy6-1----o2-k--.-863d----e8gn---d-" />
+    <EmbeddedResource Include="7c--c---21f-f-txo-.g----5---r-6h--e-l" LogicalName="7cc21fftxo.g5r6hel" />
+    <EmbeddedResource Include="---0l8-8-wxv-d-f-h.54-f-2-y---b----j-" LogicalName="0l88wxvdfh.54f2ybj" />
+    <EmbeddedResource Include="---uy6-1----o2-k--.-863d----e8gn---d-" LogicalName="uy61o2k.863de8gnd" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="System.Speech" />
+    <Reference Include="System.Core" />
+    <Reference Include="AxInterop.WMPLib">
+      <HintPath>..\..\..\Program Files (x86)\kripytoniano\JARVIS IA\AxInterop.WMPLib.dll</HintPath>
+    </Reference>
+    <Reference Include="Interop.WMPLib">
+      <HintPath>..\..\..\Program Files (x86)\kripytoniano\JARVIS IA\Interop.WMPLib.dll</HintPath>
+    </Reference>
+    <Reference Include="taglib-sharp">
+      <HintPath>..\..\..\Program Files (x86)\kripytoniano\JARVIS IA\taglib-sharp.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Management" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Xml.Linq" />
+  </ItemGroup>
+</Project>
